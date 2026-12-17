@@ -1,2 +1,1 @@
-# methods practice
-general repository for Quantitative Methods in Political Science
+# quant methods in political science, assignment 1
