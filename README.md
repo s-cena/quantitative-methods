@@ -1,1 +1,1 @@
-# quant methods in political science, assignment 1
+# quant methods in political science, assignemnts
